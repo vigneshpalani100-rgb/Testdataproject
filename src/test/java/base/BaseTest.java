@@ -11,6 +11,7 @@ import org.testng.Assert;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.Listeners;
 
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserType;
@@ -21,6 +22,7 @@ import com.microsoft.playwright.options.SelectOption;
 
 import extentlisteners.ExtentListeners;
 
+@Listeners({io.qameta.allure.testng.AllureTestNg.class})
 public class BaseTest {
 
 	private Playwright playwright;

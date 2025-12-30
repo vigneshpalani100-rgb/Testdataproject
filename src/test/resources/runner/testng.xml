@@ -3,6 +3,7 @@
 <suite name="Data Driven Framework">
 
 	<listeners>
+	<listener class-name="io.qameta.allure.testng.AllureTestNg"/>
 		<listener class-name="extentlisteners.ExtentListeners" />
 	</listeners>
 	<test name="Bank Manager Login Test">
